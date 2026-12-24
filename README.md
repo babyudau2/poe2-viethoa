@@ -2,7 +2,7 @@
 
 **Không cần mã kích hoạt.** Tải file zip, giải nén và mở lên là dùng được.
 
-### [Tải PoE2-VietHoa-2.0.zip](https://github.com/babyudau2/poe2-viethoa/releases/download/v2.0.3/PoE2-VietHoa-2.0.zip)
+### [Tải PoE2-VietHoa-2.0.zip](https://github.com/babyudau2/poe2-viethoa/releases/download/v2.0.4/PoE2-VietHoa-2.0.zip)
 
 1. Giải nén toàn bộ file zip vào một thư mục.
 2. Trong game, chọn ngôn ngữ tiếng Anh và chế độ Windowed hoặc Windowed Fullscreen.
@@ -13,7 +13,7 @@ Nhấn F9 để bật hoặc tắt, F10 để dịch màn hình đang xem, Ctrl 
 
 Bản dịch chạy trên máy bạn, không cần Internet. Yêu cầu Windows 10 hoặc 11 (64-bit) có gói nhận dạng chữ tiếng Anh. File EXE chưa có chữ ký số nên Windows có thể hiện cảnh báo SmartScreen.
 
-Discord: https://discord.gg/jNy9dqB3BZ
+Discord: https://discord.gg/GhmdVR8wd5
 
 **lỗi thường gặp**
 1. Smart App Control
