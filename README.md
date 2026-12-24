@@ -2,7 +2,7 @@
 
 **Không cần mã kích hoạt.** Tải file zip, giải nén và mở lên là dùng được.
 
-### [Tải PoE2-VietHoa-2.0.zip](https://github.com/babyudau2/poe2-viethoa/releases/download/v2.0.2/PoE2-VietHoa-2.0.zip)
+### [Tải PoE2-VietHoa-2.0.zip](https://github.com/babyudau2/poe2-viethoa/releases/download/v2.0.3/PoE2-VietHoa-2.0.zip)
 
 1. Giải nén toàn bộ file zip vào một thư mục.
 2. Trong game, chọn ngôn ngữ tiếng Anh và chế độ Windowed hoặc Windowed Fullscreen.
