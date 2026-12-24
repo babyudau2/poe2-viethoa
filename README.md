@@ -75,3 +75,11 @@ Nhấn Alt + F10 để tắt tự dịch, khi cần thì nhấn F10.
 
 Discord: https://discord.gg/GhmdVR8wd5. Khi báo lỗi, gửi kèm ảnh chụp màn hình có chữ tiếng Anh gốc.
 
+## Giấy phép và ghi công
+
+Copyright (c) 2026 babyudau2. Ứng dụng được phát hành miễn phí nhưng không phải mã nguồn mở.
+
+- Path of Exile 2 cùng tên gọi và văn bản trong game thuộc về Grinding Gear Games. Đây là công cụ do người chơi làm, không phải của Grinding Gear Games.
+- Mô hình dịch: [OPUS-MT Anh-Việt](https://huggingface.co/Helsinki-NLP/opus-mt-en-vi) của Helsinki-NLP, giấy phép Apache 2.0, đã chuyển sang int8.
+- Dữ liệu tham khảo: [PoE2DB](https://poe2db.tw/us/) (nội dung wiki theo CC BY-NC-SA 3.0) và RePoE (MIT).
+- Các thư viện Rust dùng giấy phép MIT hoặc tương thích.
