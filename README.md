@@ -15,6 +15,6 @@ Bản dịch chạy trên máy bạn, không cần Internet. Yêu cầu Windows 
 
 Launcher cũ có mã kích hoạt không tự cập nhật lên bản này. Hãy tải file zip ở trên.
 
-Discord: https://discord.gg/tDeptnmUR
+Discord: https://discord.gg/jNy9dqB3BZ
 
 Mô hình dịch: OPUS-MT (Helsinki-NLP). Dữ liệu: PoE2DB, RePoE. Đây là công cụ do người chơi làm, không thuộc Grinding Gear Games.
