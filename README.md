@@ -15,4 +15,12 @@ Bản dịch chạy trên máy bạn, không cần Internet. Yêu cầu Windows 
 
 Discord: https://discord.gg/jNy9dqB3BZ
 
+**lỗi thường gặp**
+1. Smart App Control
+- Nhấn phím Windows, gõ Windows Security rồi mở ứng dụng (hoặc vào Settings > Privacy & security > Windows Security > Open Windows Security).
+- Chọn mục App & browser control.
+- Nhấn vào dòng Smart App Control settings.
+- Chuyển sang Off, sau đó nhấn Yes nếu hộp thoại xác nhận (User Account Control) hiện ra.
 
+2. lỗi Windows protected Your Pc ( do phần mềm làm bằng Rust nên sẽ có 1 số máy hiện lỗi này)
+- bấm more info và chạy là được
