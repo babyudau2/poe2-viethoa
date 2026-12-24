@@ -13,8 +13,6 @@ Nhấn F9 để bật hoặc tắt, F10 để dịch màn hình đang xem, Ctrl 
 
 Bản dịch chạy trên máy bạn, không cần Internet. Yêu cầu Windows 10 hoặc 11 (64-bit) có gói nhận dạng chữ tiếng Anh. File EXE chưa có chữ ký số nên Windows có thể hiện cảnh báo SmartScreen.
 
-Launcher cũ có mã kích hoạt không tự cập nhật lên bản này. Hãy tải file zip ở trên.
-
 Discord: https://discord.gg/jNy9dqB3BZ
 
-Mô hình dịch: OPUS-MT (Helsinki-NLP). Dữ liệu: PoE2DB, RePoE. Đây là công cụ do người chơi làm, không thuộc Grinding Gear Games.
+
